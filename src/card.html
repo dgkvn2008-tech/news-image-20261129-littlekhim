@@ -1,36 +1,117 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><style>
-*{box-sizing:border-box;margin:0}
-body{width:1024px;height:1024px;background:#f4f1ea;font-family:Georgia,"Times New Roman",serif;color:#1a1a1a;padding:28px}
-header{border-bottom:4px double #1a1a1a;padding-bottom:10px;display:flex;justify-content:space-between;align-items:flex-end}
-h1{font-size:40px;white-space:nowrap;letter-spacing:1px}
-.date{font:700 26px Arial,sans-serif;background:#b3121f;color:#fff;padding:6px 14px}
-.lead{display:flex;gap:18px;margin:16px 0;border-bottom:2px solid #1a1a1a;padding-bottom:14px}
-.lead .ic{font-size:96px;line-height:1}
-.lead h2{font-size:38px;line-height:1.1}
-.lead p{font:20px Arial,sans-serif;margin-top:6px}
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.c{background:#fff;border-top:5px solid var(--k);padding:10px 12px;height:206px}
-.c .ic{font-size:44px;line-height:1}
-.tag{font:700 13px Arial,sans-serif;color:var(--k);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
-.c h3{font-size:22px;line-height:1.12;margin-top:3px}
-.c p{font:15px Arial,sans-serif;margin-top:4px;color:#333}
-footer{margin-top:12px;font:14px Arial,sans-serif;color:#555;text-align:center}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1024px;height:1024px;background:#f3efe6;font-family:Georgia,"Times New Roman",serif;color:#16161a;padding:18px 20px;overflow:hidden}
+.sans{font-family:Arial,Helvetica,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:4px double #16161a;padding-bottom:8px}
+h1{font-size:44px;letter-spacing:.5px;line-height:1}
+h1 small{display:block;font:700 13px Arial,sans-serif;letter-spacing:3px;color:#666;margin-bottom:4px}
+.date{background:#b3121f;color:#fff;text-align:center;padding:6px 16px;font:700 15px Arial,sans-serif;letter-spacing:2px}
+.date b{display:block;font:700 34px Georgia,serif;letter-spacing:0}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);border-bottom:2px solid #16161a;margin-top:8px}
+.stats div{padding:6px 8px;border-right:1px solid #c9c2b2}
+.stats div:last-child{border:0}
+.stats b{display:block;font:700 28px Georgia,serif;color:var(--k)}
+.stats span{font:12px/1.2 Arial,sans-serif;color:#333}
+.top{display:grid;grid-template-columns:560px 1fr;gap:14px;margin-top:10px}
+.lead{border-top:6px solid #b3121f;background:#fff;padding:10px 14px}
+.kick{font:700 12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--k,#b3121f)}
+.lead h2{font-size:33px;line-height:1.06;margin:4px 0 6px}
+.lead p{font:15px/1.35 Arial,sans-serif;color:#222}
+.lead .row{display:flex;gap:12px;align-items:center;margin-top:8px}
+.bar{flex:1}
+.bar .seg{height:22px;display:flex;border-radius:3px;overflow:hidden;font:700 11px Arial,sans-serif;color:#fff}
+.bar .seg div{display:flex;align-items:center;justify-content:center}
+.bar .lab{display:flex;justify-content:space-between;font:11px Arial,sans-serif;color:#444;margin-top:3px}
+.map{background:#fff;border-top:6px solid #16161a;padding:8px 10px;position:relative}
+.map svg{display:block}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:10px}
+.c{background:#fff;border-top:5px solid var(--k);padding:7px 9px 8px;height:146px;position:relative}
+.c .n{position:absolute;top:6px;right:8px;width:20px;height:20px;border-radius:50%;background:var(--k);color:#fff;font:700 11px/20px Arial,sans-serif;text-align:center}
+.c .ic{font-size:26px;line-height:1}
+.c h3{font-size:17px;line-height:1.12;margin-top:3px}
+.c p{font:12.5px/1.3 Arial,sans-serif;color:#333;margin-top:3px}
+.briefs{margin-top:7px;border-top:2px solid #16161a;padding-top:6px;font:12px/1.4 Arial,sans-serif;columns:2;column-gap:22px}
+.briefs b{font-weight:700}
+footer{margin-top:5px;font:10.5px Arial,sans-serif;color:#666;text-align:center}
 </style></head><body>
-<header><h1>THE WORLD IN ONE DAY</h1><div class="date">SUNDAY 29 NOV 2026</div></header>
-<div class="lead"><div class="ic">🗳️</div><div>
-<h2>Spain swings right: Sánchez concedes snap election</h2>
-<p>With ~90% counted, People's Party and far-right Vox on course for enough seats to form a government.</p></div></div>
-<div class="grid">
-<div class="c" style="--k:#1f6f43"><div class="ic">🕊️</div><div class="tag">Middle East</div><h3>Israel approves Gaza stabilization force pilot</h3><p>Cabinet OKs first deployment of the international force meant to disarm Hamas.</p></div>
-<div class="c" style="--k:#8a4b00"><div class="ic">🚀</div><div class="tag">Gulf</div><h3>Saudi coalition downs 3 Houthi missiles</h3><p>Pakistan says it will send troops to bolster Saudi defences.</p></div>
-<div class="c" style="--k:#0b4f8a"><div class="ic">🛢️</div><div class="tag">South Atlantic</div><h3>Tribunal refuses to halt Falklands oil project</h3><p>18–3 vote rejects Argentina's bid to freeze Sea Lion drilling.</p></div>
-<div class="c" style="--k:#b3121f"><div class="ic">✈️</div><div class="tag">Asia</div><h3>Myanmar airstrikes kill 70+</h3><p>Military raids on two days kill children among dozens of civilians.</p></div>
-<div class="c" style="--k:#b3121f"><div class="ic">🏫</div><div class="tag">Afghanistan</div><h3>School blast in Kunar: 10 dead, 110 hurt</h3><p>Most of the victims are children.</p></div>
-<div class="c" style="--k:#5a3d8a"><div class="ic">⚖️</div><div class="tag">Justice</div><h3>Duterte set for trial at the ICC</h3><p>Ex-Philippine president faces The Hague over drug-war killings.</p></div>
-<div class="c" style="--k:#6b6b6b"><div class="ic">🌋</div><div class="tag">Disasters</div><h3>M6.2 quake hits Kamchatka</h3><p>Separate M5.0 tremor shatters windows at Los Angeles airport.</p></div>
-<div class="c" style="--k:#6b6b6b"><div class="ic">🚁</div><div class="tag">Americas</div><h3>Peru army helicopter crash kills 8</h3><p>Pilot is the only survivor.</p></div>
-<div class="c" style="--k:#c76b00"><div class="ic">📦</div><div class="tag">Labour</div><h3>Amazon workers rally for strike in 20 countries</h3><p>Global day of action across warehouses.</p></div>
+<header>
+  <h1><small>A ONE-PAGE SUMMARY OF THE DAY'S WORLD NEWS</small>The World on Sunday</h1>
+  <div class="date">SUNDAY<b>29 Nov 2026</b></div>
+</header>
+
+<div class="stats">
+  <div style="--k:#b3121f"><b>79%+</b><span>turnout in Spain's snap election</span></div>
+  <div style="--k:#1d4e89"><b>1,017</b><span>Ukrainian drones Russia says it downed overnight</span></div>
+  <div style="--k:#8a4b00"><b>3</b><span>Houthi ballistic missiles intercepted over Saudi Arabia</span></div>
+  <div style="--k:#9b1c1c"><b>70+</b><span>civilians killed in Myanmar military airstrikes</span></div>
+  <div style="--k:#c76b00"><b>20</b><span>countries in Amazon workers' strike day</span></div>
+  <div style="--k:#555"><b>M6.2</b><span>quake off Kamchatka; M5.0 jolts Los Angeles</span></div>
 </div>
-<footer>Nine stories across Europe, the Middle East, Asia, the Americas and the South Atlantic · Sources: Anadolu Agency, Euronews, Morning Star world briefs, 29 November 2026</footer>
+
+<div class="top">
+  <div class="lead" style="--k:#b3121f">
+    <div class="kick">① Europe · Spain votes</div>
+    <h2>Spain's right wins snap election; Sánchez era ends</h2>
+    <p>The conservative People's Party comes first and is on course to govern with the far-right Vox, ending eight years of Pedro Sánchez's Socialist-led government. Turnout tops 79%, well above 2023.</p>
+    <div class="row">
+      <div style="font-size:40px">🗳️</div>
+      <div class="bar">
+        <div class="seg"><div style="width:53%;background:#1f5fa8">PP + VOX: RIGHT BLOC</div><div style="width:7%;background:#8aa0b8">OTHERS</div><div style="width:40%;background:#c0392b">PSOE + LEFT</div></div>
+        <div class="lab"><span>Illustrative: PP first, needs Vox for a majority</span><span>Sánchez concedes</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="map">
+    <div class="kick" style="--k:#16161a">Where the day's stories happened</div>
+    <svg width="414" height="206" viewBox="0 0 360 180">
+      <rect width="360" height="180" fill="#dfe8ee"/>
+      <g fill="#c9bfa9" stroke="#a89f8a" stroke-width=".6">
+        <path d="M20,30 L70,22 L110,28 L118,48 L100,62 L92,80 L78,86 L66,78 L52,62 L34,56 Z"/>
+        <path d="M82,92 L100,94 L112,110 L106,132 L96,154 L88,150 L84,126 L78,108 Z"/>
+        <path d="M168,30 L200,24 L206,40 L192,52 L176,54 L166,44 Z"/>
+        <path d="M170,62 L198,58 L214,72 L212,96 L200,122 L188,128 L180,106 L168,86 Z"/>
+        <path d="M206,26 L300,20 L340,36 L330,56 L300,64 L276,82 L256,74 L238,84 L222,70 L210,52 Z"/>
+        <path d="M290,104 L322,100 L332,118 L312,126 L292,118 Z"/>
+      </g>
+      <g font-family="Arial" font-size="8" font-weight="700" fill="#fff" text-anchor="middle">
+        <circle cx="176" cy="50" r="7" fill="#b3121f"/><text x="176" y="53">1</text>
+        <circle cx="203" cy="36" r="7" fill="#1d4e89"/><text x="203" y="39">2</text>
+        <circle cx="222" cy="68" r="7" fill="#8a4b00"/><text x="222" y="71">3</text>
+        <circle cx="210" cy="78" r="7" fill="#8a4b00"/><text x="210" y="81">4</text>
+        <circle cx="200" cy="60" r="7" fill="#1f6f43"/><text x="200" y="63">5</text>
+        <circle cx="256" cy="74" r="7" fill="#9b1c1c"/><text x="256" y="77">6</text>
+        <circle cx="236" cy="56" r="7" fill="#9b1c1c"/><text x="236" y="59">7</text>
+        <circle cx="96" cy="158" r="7" fill="#0b4f8a"/><text x="96" y="161">8</text>
+        <circle cx="270" cy="84" r="7" fill="#5a3d8a"/><text x="270" y="87">9</text>
+        <circle cx="318" cy="34" r="7" fill="#555"/><text x="318" y="37">10</text>
+        <circle cx="86" cy="104" r="7" fill="#555"/><text x="86" y="107">11</text>
+        <circle cx="40" cy="48" r="7" fill="#c76b00"/><text x="40" y="51">12</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="c" style="--k:#1d4e89"><div class="n">2</div><div class="ic">🛩️</div><div class="kick">Ukraine war</div><h3>Russia says it downed 1,017 drones</h3><p>2nd night over 1,000. Russian strikes kill 3; Zelensky: ready for a ceasefire on the current line.</p></div>
+  <div class="c" style="--k:#8a4b00"><div class="n">3</div><div class="ic">🛢️</div><div class="kick">Strait of Hormuz</div><h3>Iran says two more tankers hit mines</h3><p>IRGC navy claim, not independently verified; a third tanker reported on fire.</p></div>
+  <div class="c" style="--k:#8a4b00"><div class="n">4</div><div class="ic">🚀</div><div class="kick">Saudi Arabia · Yemen</div><h3>3 Houthi missiles shot down; Pakistan to send troops</h3><p>Saudi-led coalition vows a response as Pakistan bolsters Saudi defences.</p></div>
+  <div class="c" style="--k:#1f6f43"><div class="n">5</div><div class="ic">🏛️</div><div class="kick">Israel</div><h3>Netanyahu–Eisenkot unity talks end with no deal</h3><p>Two-hour meeting fails to agree a national unity government.</p></div>
+  <div class="c" style="--k:#9b1c1c"><div class="n">6</div><div class="ic">✈️</div><div class="kick">Myanmar</div><h3>Airstrikes kill 70+ civilians, children among dead</h3><p>Nationalists also rally against the ICJ's Rohingya genocide ruling.</p></div>
+  <div class="c" style="--k:#9b1c1c"><div class="n">7</div><div class="ic">🏫</div><div class="kick">Afghanistan</div><h3>Blast at Kunar school kills 10, injures 110</h3><p>Most of the victims are children.</p></div>
+  <div class="c" style="--k:#0b4f8a"><div class="n">8</div><div class="ic">⚓</div><div class="kick">Falklands</div><h3>Tribunal refuses Argentina's bid to halt oil drilling</h3><p>Sea Lion offshore project can go ahead.</p></div>
+  <div class="c" style="--k:#5a3d8a"><div class="n">9</div><div class="ic">⚖️</div><div class="kick">Philippines · ICC</div><h3>Duterte heads toward trial in The Hague</h3><p>Ex-president faces ICC charges over drug-war killings.</p></div>
+  <div class="c" style="--k:#555"><div class="n">10</div><div class="ic">🌋</div><div class="kick">Quakes</div><h3>M6.2 off Kamchatka; M5.0 shakes Los Angeles</h3><p>LA tremor shatters windows at LAX; aftershocks follow.</p></div>
+  <div class="c" style="--k:#555"><div class="n">11</div><div class="ic">🚁</div><div class="kick">Peru</div><h3>Army helicopter crash kills 8</h3><p>The pilot is the only survivor.</p></div>
+  <div class="c" style="--k:#c76b00"><div class="n">12</div><div class="ic">📦</div><div class="kick">Labour</div><h3>Amazon workers strike across 20 countries</h3><p>Global day of action at warehouses and depots.</p></div>
+  <div class="c" style="--k:#2d6a8a"><div class="n">⊕</div><div class="ic">✊</div><div class="kick">Georgia · Albania</div><h3>Tens of thousands rally for Georgia's EU path</h3><p>In Tirana, protesters demand the prime minister resign.</p></div>
+</div>
+
+<div class="briefs">
+  <b>Diplomacy:</b> UN rapporteur Francesca Albanese is refused entry to Costa Rica and flies on to Mexico City. ·
+  <b>Ukraine:</b> Moscow claims the village of Kolomiytsi in Dnipropetrovsk; Kyiv says it hit a chemical plant in Russia's Samara region. ·
+  <b>Tech:</b> SpaceX denies a report that Iran used Starlink in attacks and demands a retraction. ·
+  <b>Business:</b> Microchip plans to spin off its data-centre unit and raises its revenue outlook.
+</div>
+<footer>Events that happened or were first reported on Sunday 29 November 2026 · Claims by warring parties are marked as claims · Sources: AA, Euronews, CNN, Al Jazeera, Kyiv Independent</footer>
 </body></html>
